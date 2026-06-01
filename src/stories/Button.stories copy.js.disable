@@ -1,0 +1,63 @@
+export default {
+  title: 'Example/Button',
+  component: Button,
+  parameters: {
+    // eyes: { baselineEnvName: "Example/Button: Large_375", include: true } , //use in case the design has consistent size across components
+    
+    layout: 'centered',
+  },
+  tags: ['autodocs'],
+  argTypes: {
+    backgroundColor: { control: 'color' },
+  },
+  args: { onClick: fn() },
+};
+
+export const Primary = {
+   parameters: {
+    eyes: { 
+      baselineEnvName: "Example/Button: Primary_375", 
+      include: true } ,
+  },
+  args: {
+
+
+    primary: true,
+    label: 'PRIMARY',
+  },
+};
+
+export const Secondary = {
+   parameters: {
+    eyes: { 
+      baselineEnvName: "Example/Button: Secondary_375", 
+      include: true } ,
+  },
+  args: {
+    label: 'ButtonSecondary',
+  },
+};
+
+export const Large = {
+   parameters: {
+    eyes: { 
+      baselineEnvName: "Example/Button: Large_375", 
+      include: true } ,
+  },
+  args: {
+    size: 'small',
+    label: 'ButtonLarge',
+  },
+};
+
+export const Small = {
+   parameters: {
+    eyes: { 
+      baselineEnvName: "Example/Button: Small_375", 
+      include: true } ,
+  },
+  args: {
+    size: 'small',
+    label: 'ButtonSmall',
+  },
+};
