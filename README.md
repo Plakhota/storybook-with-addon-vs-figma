@@ -1,4 +1,46 @@
-# Applitools Tutorial - Storybook React
+# Applitools Tutorial - Storybook vs Figma design
+
+
+What are we doing: the process below is an addition to Applitools regreession
+
+In Figma:
+
+Set up Figma project with names , like “Example/Button: Primary” (“<Library name>/<Component name>: <Story>”). The name will be used as Test-Name in Applitools. The Storybook plugin uses the same 
+
+
+
+Use Applitools plugin for Figma to upload design to Applitools.
+
+
+
+Set App Name. The value will be also used in the Storybook project (appName)
+
+
+
+Click Export 
+
+
+Copy the Baseline name (like “Page 1_375”) - it will be used in the Storybook project (baselineEnvName). The number after underscore represents viewport width. It is recommended to have designs with uniform widths to have a more informative comparison:
+
+
+
+
+Observe that the baselines are uploaded: https://eyes.applitools.com/app/test-results/00000251622068409799/00000251622068402969/steps/1?accountId=HduiGUR1VkGtaEMFmXRuxA~~&mode=step-editor
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
 
 Get started with Applitools Eyes visual testing with this example of using [Storybook](https://storybook.js.org/) and our [Eyes Storybook SDK](https://applitools.com/tutorials/sdks/storybook).
 
